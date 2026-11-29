@@ -21,7 +21,7 @@ jobs:
       matrix:
         include:
           # macOS - Apple Silicon (native on the arm64 runner)
-          - os: macos-14
+          - os: macos-26
             target: aarch64-apple-darwin
             platform: aarch64-macos
             asset_name: libsteel_nrepl-aarch64-macos.dylib
@@ -29,7 +29,7 @@ jobs:
 
           # macOS - Intel (cross-compiled from the arm64 runner; the Apple
           # toolchain ships both arches, so no extra linker is needed)
-          - os: macos-14
+          - os: macos-26
             target: x86_64-apple-darwin
             platform: x86_64-macos
             asset_name: libsteel_nrepl-x86_64-macos.dylib
